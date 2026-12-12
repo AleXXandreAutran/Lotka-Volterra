@@ -1,4 +1,3 @@
+# Lotka–Volterra Optimal Control
 
-# Lotka-Volterra optimal control
-
-This repository contains the Python scripts used for the numerical experiments in the study of controlled Lotka-Volterra reaction-diffusion systems.
+These are the Python scripts from my master's project on predator–prey models with diffusion. They simulate the model in 1D and 2D and compare three methods for finding the best control.
