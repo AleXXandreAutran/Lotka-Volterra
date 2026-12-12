@@ -2,7 +2,11 @@ import os
 import numpy as np
 import matplotlib.pyplot as plt
 
-from optimal_control_core import projected_gradient_residual
+from importlib import import_module
+
+from optimal_control_core import P, x, tgrid, v1_tar, v2_tar, projected_gradient_residual
+
+results = import_module("04_run_baseline_comparison").results
 
 
 # 13. Comparative plots -- improved version
