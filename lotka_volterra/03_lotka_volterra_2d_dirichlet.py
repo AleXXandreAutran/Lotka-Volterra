@@ -179,7 +179,7 @@ print("Number of frames:", len(t_hist))
 
 # Output directory
 
-output_dir = os.path.expanduser("~/Desktop")
+output_dir = "outputs"
 os.makedirs(output_dir, exist_ok=True)
 
 
@@ -318,6 +318,3 @@ print(animation_filename)
 
 plt.show()
 
-
-# Open the saved animation on macOS
-os.system(f'open "{animation_filename}"')
