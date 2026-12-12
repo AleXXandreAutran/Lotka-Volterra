@@ -1,3 +1,1 @@
-# Lotka–Volterra Optimal Control
-
-These are the Python scripts from my master's project on predator–prey models with diffusion. They simulate the model in 1D and 2D and compare three methods for finding the best control.
+Here are the Python scripts I wrote during my research internship at the University of Geneva, Numerical Simulation and Optimal Control of Spatial Lotka–Volterra Systems. They simulate a predator–prey model with diffusion in 1D and 2D, then compare forward–backward sweep, projected gradient and L-BFGS-B for computing an optimal control.
